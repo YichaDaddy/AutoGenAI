@@ -2,12 +2,12 @@
   "coach_summary": "",
   "freshness": {
     "data_through": "2026-11-19",
-    "generated_on": "2026-12-02",
+    "generated_on": "2026-12-03",
     "is_stale": true
   },
   "plan_compliance_ratio": null,
   "race": {
-    "days_remaining": 18,
+    "days_remaining": 17,
     "distance_km": 42.195,
     "name": "2026 台北馬拉松",
     "race_date": "2026-12-20"
@@ -23,7 +23,7 @@
   },
   "volume": {
     "activity_count_7_days": 0,
-    "last_28_days_km": 49.32,
+    "last_28_days_km": 43.02,
     "last_7_days_km": 0.0
   }
 }
